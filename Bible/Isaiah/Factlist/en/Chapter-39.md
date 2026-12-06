@@ -1,0 +1,53 @@
+# Isaiah Chapter 39 — Facts from the Hebrew Original (Bullet Edition)
+
+- At that time Merodach-baladan, king of Babylon, sent envoys to Hezekiah (v. 1)
+- Merodach-baladan was the son of Baladan (v. 1)
+- The envoys brought a letter for Hezekiah (v. 1)
+- The envoys brought a gift for Hezekiah (v. 1)
+- Merodach-baladan had heard that Hezekiah had been sick (v. 1)
+- Merodach-baladan had heard that he had become strong again (v. 1)
+- Hezekiah was glad because the envoys had come (v. 2)
+- Hezekiah showed the envoys his treasure house (v. 2)
+- The treasure house held silver (v. 2)
+- The treasure house held gold (v. 2)
+- The treasure house held spices (v. 2)
+- The treasure house held precious oil (v. 2)
+- Hezekiah showed them his entire armory (v. 2)
+- Hezekiah showed them everything in his storehouses (v. 2)
+- There was nothing in Hezekiah's house that he did not show them (v. 2)
+- There was nothing in his whole realm that he did not show them (v. 2)
+- The prophet Isaiah came to King Hezekiah (v. 3)
+- Isaiah asked Hezekiah what those men had said (v. 3)
+- Isaiah asked Hezekiah where they had come to him from (v. 3)
+- Hezekiah said they had come to him from a far country (v. 3)
+- Hezekiah said they had come from Babylon (v. 3)
+- Isaiah asked Hezekiah what they had seen in his house (v. 4)
+- Hezekiah said they had seen everything in his house (v. 4)
+- Hezekiah said there was nothing in his storehouses that he had not shown them (v. 4)
+- Isaiah told Hezekiah to hear the word of the LORD of hosts (v. 5)
+- The LORD said days were coming (v. 6)
+- The LORD said everything in Hezekiah's house would be carried off to Babylon (v. 6)
+- The LORD said everything his ancestors had stored up until today would be carried off to Babylon (v. 6)
+- The LORD said nothing would be left behind (v. 6)
+- The LORD said some would be taken from Hezekiah's descendants (v. 7)
+- Those descendants would be his own children, born from him (v. 7)
+- The LORD said they would become eunuchs in the palace of the king of Babylon (v. 7)
+- Hezekiah said to Isaiah: The word of the LORD that you have spoken is good (v. 8)
+- Hezekiah thought to himself: There will be peace in his own days (v. 8)
+- Hezekiah thought to himself: There will be truth in his own days (v. 8)
+**Implied facts:**
+- (Babylon was a far country; the envoys had traveled a long way to get there) (v. 3)
+- (Hezekiah was completely unguarded; he showed the Babylonian envoys his entire wealth) (v. 2)
+- (Hezekiah answered Isaiah's questions honestly, just as they were) (v. 4)
+- (The judgment would fall on the descendants after Hezekiah's death; his own days would still have peace) (v. 8)
+- (What Hezekiah cared about was the peace of his own days) (v. 8)
+**Notes on the original text:**
+- "He heard that he had been sick and had grown strong" in verse 1 is וַיִּשְׁמַע כִּי חָלָה וַיֶּחֱזָק (vayishma ki chalah vayechezaq)
+- The Babylonian delegation's stated errand was to congratulate the king on his recovery
+- The real errand was to size up his strength
+- In verse 2, Hezekiah "was glad over them" — one verb captures all of his delight
+- "There was nothing he did not show them" appears twice, once in the narrator's words (verse 2) and once from Hezekiah's own mouth (verse 4)
+- Isaiah asks, "What did they see in your house?" and the king repeats the whole thing without hesitation
+- The reader can hear it: he still has no idea what he has done
+- Hezekiah's last line in verse 8 turns on בְּיָמָי (beyamai), "in my days"
+- It is the coldest stroke in the passage: the judgment falls on his descendants, and he is content as long as his own generation has peace

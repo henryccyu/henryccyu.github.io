@@ -1,0 +1,75 @@
+# Isaiah Chapter 31 — Facts from the Hebrew Original (Bullet Edition)
+
+- Woe to those who go down to Egypt for help (v. 1)
+- They rely on horses (v. 1)
+- They trust in the great number of chariots (v. 1)
+- They trust in the strength of the horsemen (v. 1)
+- But they do not look to the Holy One of Israel (v. 1)
+- They do not ask the LORD for counsel (v. 1)
+- Yet he is wise too (v. 2)
+- He will bring disaster (v. 2)
+- He will not take back his words (v. 2)
+- He will rise up against the house of evildoers (v. 2)
+- He will rise against those who help evildoers (v. 2)
+- The Egyptians are only men (v. 3)
+- The Egyptians are not God (v. 3)
+- Their horses are only flesh (v. 3)
+- Their horses are not spirit (v. 3)
+- When the LORD stretches out his hand, the helper will stumble (v. 3)
+- The one being helped will fall (v. 3)
+- They will perish together (v. 3)
+- The LORD said this to me (v. 4)
+- A lion growls over its prey (v. 4)
+- A young lion growls over its prey (v. 4)
+- Even if a whole crowd of shepherds is called out against it (v. 4)
+- It is not frightened by their voices (v. 4)
+- It does not back down at their shouting (v. 4)
+- In the same way, the LORD of hosts will come down (v. 4)
+- The LORD will fight on Mount Zion (v. 4)
+- The LORD will fight on its hill (v. 4)
+- The LORD of hosts will protect Jerusalem the way birds spread their wings (v. 5)
+- He will protect her (v. 5)
+- He will deliver her (v. 5)
+- He will pass over her (v. 5)
+- He will rescue her (v. 5)
+- People of Israel, come back (v. 6)
+- Come back to the one you have deeply rebelled against (v. 6)
+- On that day, every person will throw away his own silver idols (v. 7)
+- Every person will throw away his own gold idols (v. 7)
+- Those idols are the sin your own hands made for yourselves (v. 7)
+- Assyria will fall by the sword (v. 8)
+- But it is not a man's sword (v. 8)
+- Assyria will be devoured by a sword (v. 8)
+- But it is not a human sword (v. 8)
+- He will flee from that sword (v. 8)
+- His young men will become forced laborers (v. 8)
+- His rock will pass away in terror (v. 9)
+- His officers will panic at the battle flag (v. 9)
+- This is the word of the LORD, whose fire is in Zion (v. 9)
+- This is the word of the LORD, whose furnace is in Jerusalem (v. 9)
+**Implied facts:**
+- (Jerusalem needs the LORD's protection and rescue right now) (v. 5)
+- (The people of Israel have not come back yet; they are still in rebellion) (v. 6)
+- (Everyone is still keeping his silver idols and gold idols) (v. 7)
+- (Assyria has not yet fallen by the sword) (v. 8)
+- (The house of evildoers has not been attacked yet) (v. 2)
+**Notes on the original text:**
+- Verse 3 sets flesh (בָּשָׂר, basar) against spirit (רוּחַ, ruach)
+- In Hebrew, basar is practically a byword for "frail and perishable"
+- The whole verse is a proverb-like pairing: the helpers are men, not God; the horses are flesh, not spirit
+- The object of their trust fails at the level of what it is
+- The ending ("they perish together") only spells out that fact
+- The order in verse 3 matters: "the helper stumbles (כָּרַע), the helped one falls (נָפַל)"
+- The rescuer goes down first, then the one being rescued
+- "Together they all perish" (יַחְדָּו כֻּלָּם יִכְלָיוּן)
+- The LORD makes one move — stretching out his hand — and both sides end at once
+- The lion picture in verse 4 needs no abstract words
+- A lion crouched over its prey will not be scared off, however loud the shepherds shout
+- God's resolve to guard Zion is put in that image: however great the uproar (הָמוֹן), it cannot change the intent of the One who has already crouched down
+- "Pass over" in verse 5 is פָּסֹחַ (pasach) — the very root of the Passover (פֶּסַח, pesach) in Exodus
+- As God once passed over the houses of Israel, so now he passes over Jerusalem
+- Joined with the "birds spreading their wings" (צִפֳּרִים עָפוֹת), the protection is both tender and heavy with Passover history
+- The ending speaks of a fire in Zion and a furnace in Jerusalem
+- This fire is not the wildfire that judges enemies; it is the fire on the altar
+- Assyria's "rock" and officers flee in panic, while Zion's altar fire burns on as usual
+- Who is enthroned in the city is plain to see

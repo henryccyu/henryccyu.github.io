@@ -1,0 +1,107 @@
+# Isaiah Chapter 32 — Facts from the Hebrew Original (Bullet Edition)
+
+- A king will rule with righteousness (v. 1)
+- His officials will govern with justice (v. 1)
+- There will be a man who is like a shelter from the wind (v. 2)
+- You can hide in him when the storm hits (v. 2)
+- He is like streams of water in a dry land (v. 2)
+- He is like the shade of a great rock for people who are worn out and can walk no further (v. 2)
+- The eyes of those who see will no longer be dim (v. 3)
+- The ears of those who hear will listen carefully (v. 3)
+- The heart of the hasty will learn to understand knowledge (v. 4)
+- The tongue of the stammerer will speak fluently (v. 4)
+- The tongue of the stammerer will speak clearly (v. 4)
+- The fool will no longer be called "noble" (v. 5)
+- The schemer will no longer be called "generous" (v. 5)
+- The fool speaks foolishness (v. 6)
+- The fool's heart spends the day plotting evil (v. 6)
+- The fool does godless things (v. 6)
+- The fool speaks wrongly about the LORD (v. 6)
+- The fool leaves the hungry with nothing to eat (v. 6)
+- The fool cuts off water from the thirsty (v. 6)
+- The schemer's methods are cruel (v. 7)
+- The schemer devises wicked schemes (v. 7)
+- The schemer uses lies to harm the poor (v. 7)
+- Even when the poor person's case is just, the schemer still harms him (v. 7)
+- The noble man plans noble things (v. 8)
+- The noble man stands firm by noble things (v. 8)
+- The prophet calls to the women who live at ease (v. 9)
+- The prophet calls to the daughters who feel no worry (v. 9)
+- He tells them: Get up and listen to my voice (v. 9)
+- In a little more than a year, they will tremble with fear (v. 10)
+- There will be no grape harvest (v. 10)
+- No fruit will be gathered (v. 10)
+- They will tremble (v. 11)
+- They will strip off their clothes and be bare (v. 11)
+- They will wrap sackcloth around their waists (v. 11)
+- They will beat their breasts and mourn for the pleasant fields (v. 12)
+- They will mourn for the fruitful vines (v. 12)
+- Thorns and briers will grow on the people's land (v. 13)
+- Thorns and briers will grow in all the joyful houses (v. 13)
+- Thorns and briers will grow in the joyful city (v. 13)
+- The palace will be abandoned (v. 14)
+- The noisy city will be left empty (v. 14)
+- The hill will become dens of wild animals forever (v. 14)
+- The watchtower will become dens of wild animals forever (v. 14)
+- It will be a delight for wild donkeys (v. 14)
+- It will be pasture for flocks (v. 14)
+- The Spirit will be poured out on us from on high (v. 15)
+- The wilderness will become a fruitful field (v. 15)
+- The fruitful field will be counted as a forest (v. 15)
+- Justice will dwell in the wilderness (v. 16)
+- Righteousness will live in the fruitful field (v. 16)
+- The fruit of righteousness will be peace (v. 17)
+- The effect of righteousness will be quietness (v. 17)
+- The effect of righteousness will be security forever (v. 17)
+- God's people will live in peaceful homes (v. 18)
+- God's people will live in secure dwellings (v. 18)
+- God's people will live in quiet resting places (v. 18)
+- Hail will strike down the forest (v. 19)
+- The city will be completely leveled (v. 19)
+- The city will be brought low to the dust (v. 19)
+- Those who sow beside all waters are blessed (v. 20)
+- Those who let the ox roam free are blessed (v. 20)
+- Those who let the donkey roam free are blessed (v. 20)
+**Implied facts:**
+- (The rulers are not righteous now) (v. 1)
+- (The people are suffering storm, drought and exhaustion now) (v. 2)
+- (The people have nowhere to hide now) (v. 2)
+- (Right now, eyes are dim) (v. 3)
+- (Right now, ears are not listening) (v. 3)
+- (Right now, reputations do not match reality) (v. 5)
+- (Fools and schemers are being praised now) (v. 5)
+- (A person is known by what he says, what he thinks, and what he does — not by his title) (vv. 6–8)
+- (Their comfortable life depends entirely on the harvest) (v. 10)
+- (Sackcloth is what people wear for mourning) (v. 11)
+- (They will soon reach that point) (v. 11)
+- (The desolation is not permanent) (v. 14)
+- (The desolation has a time limit) (v. 14)
+- (The Spirit has not been poured out yet) (v. 15)
+- (The wilderness is still wilderness) (v. 15)
+- (There is no justice yet) (v. 16)
+- (There is no righteousness yet) (v. 16)
+- (There is no peace yet) (v. 17)
+- (There is no security yet) (v. 17)
+- (In that day there will be so much water that crops can be planted anywhere) (v. 20)
+- (Livestock will not need to be penned in) (v. 20)
+**Notes on the original text:**
+- In verse 1 the "king" rules with righteousness
+- In verse 2 the text immediately says "a man" (אִישׁ, ish) will be the shelter, the streams, the rock's shade
+- The ruler's job is redefined: not taxation and war, but giving people cover
+- All four images come from a traveler's experience — wind, storm, drought, and exhaustion under the blazing sun
+- The fool (נָבָל, naval) and the noble man (נָדִיב, nadiv) begin with similar sounds
+- Yet the prophet insists that the name must match the reality
+- In verse 6 the naval "speaks nevalah (נְבָלָה), foolishness" — an echo of the same root
+- A righteous kingdom starts with calling things by their right names
+- "In a little more than a year" in verse 10 is שָׁנָה וְיָמִים (shanah veyamim), "a year and some days"
+- The deadline is stated with unusual precision: not a distant prophecy, but before the next harvest season
+- The comfortable women are named because the harvest is exactly what their comfort rests on
+- "Until the Spirit is poured out from on high" in verse 15 uses יֵעָרֶה (ye'areh), a verb of pouring out and emptying
+- The Spirit does not drip; he is poured
+- "Until" (עַד, ad) is the hinge of the whole section: however long the list of desolation in verse 14, it has a term limit
+- Verse 17 uses two different words for what righteousness produces: מַעֲשֵׂה (ma'aseh), the finished "product," and עֲבֹדָה (avodah), the "yield of cultivation"
+- Avodah is the same word used for farm work
+- Righteousness has a harvest like a crop: peace is its product, and quietness and trust are its long-term effect
+- In verse 20, letting the ox and the donkey roam free is מְשַׁלְּחֵי רֶגֶל (meshalchei regel), literally "letting their legs go out"
+- The chapter opens with the king's righteousness and closes with ordinary farmers' fields
+- The final blessing uses no palace imagery at all — only farm life

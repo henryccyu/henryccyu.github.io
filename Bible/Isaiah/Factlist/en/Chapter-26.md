@@ -1,0 +1,104 @@
+# Isaiah Chapter 26 — Facts from the Hebrew Original (Bullet Edition)
+
+- On that day, this song will be sung in the land of Judah (v. 1)
+- We have a strong city (v. 1)
+- He sets salvation as the city walls (v. 1)
+- He sets salvation as the outer rampart (v. 1)
+- Open the gates (v. 2)
+- Let the righteous nation that keeps faith come in (v. 2)
+- You keep the one whose mind is steadfast in perfect peace (v. 3)
+- It is because he trusts in you (v. 3)
+- Trust in the LORD forever (v. 4)
+- In the LORD there is the everlasting Rock (v. 4)
+- He humbles those who live on high (v. 5)
+- He brings the lofty city down (v. 5)
+- He brings the city down to the ground (v. 5)
+- He brings the city down to the dust (v. 5)
+- Feet will trample it (v. 6)
+- The feet of the poor will trample it (v. 6)
+- The steps of the needy will trample it (v. 6)
+- The path of the righteous is level (v. 7)
+- The Upright One makes the righteous person's path level (v. 7)
+- We wait for you in the path of your judgments (v. 8)
+- Your name is the desire of our hearts (v. 8)
+- Your remembrance is the desire of our hearts (v. 8)
+- At night, my soul longs for you (v. 9)
+- The spirit within me seeks you eagerly (v. 9)
+- When you carry out judgments on the earth, the people of the world learn righteousness (v. 9)
+- The wicked are shown favor, yet they still do not learn righteousness (v. 10)
+- In a land of uprightness the wicked keep doing wrong (v. 10)
+- The wicked do not see the LORD's majesty (v. 10)
+- LORD, your hand is lifted up (v. 11)
+- But they do not see it (v. 11)
+- Let them see your zeal for your people and be ashamed (v. 11)
+- Fire will consume your enemies (v. 11)
+- LORD, you will establish peace for us (v. 12)
+- Everything we have done, you have done for us (v. 12)
+- The LORD is our God (v. 13)
+- Besides you, other lords once ruled over us (v. 13)
+- We remember your name alone (v. 13)
+- They are dead; they will not live again (v. 14)
+- The shades will not rise (v. 14)
+- You punished them (v. 14)
+- You destroyed them (v. 14)
+- You wiped out every memory of them (v. 14)
+- LORD, you have increased the nation (v. 15)
+- You have gained glory (v. 15)
+- You have stretched the borders of the land far away (v. 15)
+- In trouble they sought you (v. 16)
+- When your discipline came on them, they poured out a whispered prayer (v. 16)
+- A pregnant woman writhes when her time comes (v. 17)
+- She cries out in her pain (v. 17)
+- We were like that before you (v. 17)
+- We were pregnant (v. 18)
+- We were in pain (v. 18)
+- What we gave birth to was like wind (v. 18)
+- We worked no salvation in the earth (v. 18)
+- No inhabitants of the earth were born (v. 18)
+- Your dead will live (v. 19)
+- Their corpses will rise (v. 19)
+- You who dwell in the dust, awake (v. 19)
+- You who dwell in the dust, sing (v. 19)
+- Your dew is a dew of light (v. 19)
+- The earth will give birth to the shades (v. 19)
+- My people, come, enter your inner rooms (v. 20)
+- Shut the doors behind you (v. 20)
+- Hide for a little while (v. 20)
+- Until the wrath has passed (v. 20)
+- The LORD is coming out of his place (v. 21)
+- The LORD will punish the inhabitants of the earth for their sin (v. 21)
+- The earth will disclose the blood shed on her (v. 21)
+- The earth will no longer cover her slain (v. 21)
+**Implied facts:**
+- (The city gates are still shut now) (v. 2)
+- (The lofty city still stands high; it has not yet been brought down) (v. 5)
+- (The people of the world have not yet learned righteousness) (v. 9)
+- (The people have no peace yet; they need the LORD to establish it) (v. 12)
+- (On their own, the people cannot accomplish salvation in the earth) (v. 18)
+- (The dead still lie in the dust; they have not yet come to life) (v. 19)
+- (The wrath has not passed yet; the people still have to hide a while) (v. 20)
+- (The slain are still covered by the earth; their blood has not yet been brought to light) (v. 21)
+**Notes on the original text:**
+- "Perfect peace" in verse 3 is שָׁלוֹם שָׁלוֹם (shalom shalom), the word "peace" said twice in a row
+- In Hebrew, repeating a word like that expresses the superlative: peace, and more peace
+- "The one whose mind is stayed" is יֵצֶר סָמוּךְ (yetzer samukh)
+- Yetzer is the thought "formed" in a person's heart
+- Yetzer shares a root with the word for a potter "forming" clay
+- Samukh means "leaned on, propped firm"
+- The heart leans steady on God first; then peace comes
+- "Everlasting Rock" in verse 4 is צוּר עוֹלָמִים (tsur olamim)
+- The phrase "in the LORD, the LORD" uses the short form of God's name, יָהּ (Yah), placed right next to the full name
+- It is like stacking the name to give it extra weight
+- Verse 14 says the enemies' dead "will not live" and their shades "will not rise"
+- Verse 19 flips it at once: "your" dead shall live, their corpses shall rise
+- It is one of the brightest resurrection hopes in the Old Testament
+- It echoes 25:8, where death is swallowed up
+- "The dew of light" in verse 19 is טַל אוֹרֹת (tal orot)
+- Orot can mean "lights"
+- Orot can also mean "plants"
+- Dew carrying light falls on the dust, and the dead are woken like plants
+- The picture lives in that double meaning
+- In verse 21 the earth "discloses her blood"
+- The earth was once forced to "drink" the blood of the murdered, as when the ground opened its mouth for Abel's blood
+- On the day of judgment she brings that blood back into the open as evidence
+- It is the opposite of covering up

@@ -1,0 +1,70 @@
+# Isaiah Chapter 25 — Facts from the Hebrew Original (Bullet Edition)
+
+- The LORD is my God (v. 1)
+- I will exalt the LORD (v. 1)
+- I will praise the LORD's name (v. 1)
+- The LORD has done wonderful things (v. 1)
+- Those things are plans formed long ago (v. 1)
+- Those plans are faithful and true (v. 1)
+- The LORD has turned a city into a heap of rubble (v. 2)
+- The LORD has made a fortified city a ruin (v. 2)
+- The palace of foreigners will no longer be a city (v. 2)
+- That palace will never be rebuilt (v. 2)
+- Strong peoples will glorify the LORD (v. 3)
+- The cities of ruthless nations will fear the LORD (v. 3)
+- The LORD has been a stronghold for the poor (v. 4)
+- The LORD has been a stronghold for the needy in their distress (v. 4)
+- The LORD is a shelter from the storm (v. 4)
+- The LORD is a shade from the heat (v. 4)
+- The breath of the ruthless is like a storm beating against a wall (v. 4)
+- The LORD subdues the noise of foreigners (v. 5)
+- That subduing is like heat cut down by the shadow of a cloud (v. 5)
+- The song of the ruthless sinks low (v. 5)
+- The LORD of hosts will prepare a rich feast for all peoples on this mountain (v. 6)
+- The feast will have rich food full of marrow (v. 6)
+- The feast will have aged wine, well refined (v. 6)
+- The LORD will remove, on this mountain, the covering that lies over the faces of all peoples (v. 7)
+- The LORD will remove the veil spread over all nations (v. 7)
+- He has swallowed up death forever (v. 8)
+- The Lord GOD will wipe away tears from every face (v. 8)
+- The LORD will remove his people's disgrace from all the earth (v. 8)
+- This is what the LORD has said (v. 8)
+- On that day, people will say: This is our God (v. 9)
+- We waited for him (v. 9)
+- He will save us (v. 9)
+- This is the LORD (v. 9)
+- We waited for him (v. 9)
+- We will rejoice and be glad in his salvation (v. 9)
+- The LORD's hand will rest on this mountain (v. 10)
+- Moab will be trampled down in his own place (v. 10)
+- Moab will be trampled like straw trampled in the water of a dung pit (v. 10)
+- He will spread out his hands in it (v. 11)
+- He spreads his hands the way a swimmer spreads his hands to swim (v. 11)
+- His pride will be brought down together with the movements of his hands (v. 11)
+- He will break down the high fortifications of your walls (v. 12)
+- He will lay the fortifications low (v. 12)
+- He will topple the fortifications to the ground (v. 12)
+- The fortifications will come down even to the dust (v. 12)
+**Implied facts:**
+- (The fortified city has not yet become a ruin) (v. 2)
+- (All peoples are still covered by the thing that lies over their faces) (v. 7)
+- (All nations are still covered by the veil) (v. 7)
+- (There are still tears on people's faces) (v. 8)
+- (The LORD's people still bear disgrace across all the earth) (v. 8)
+- (The people are still waiting for the LORD to come and save them) (v. 9)
+- (Moab is still proud; he has not yet been brought down) (v. 11)
+**Notes on the original text:**
+- In verse 1, "faithful and true" is אֱמוּנָה אֹמֶן (emunah omen)
+- "Faithfulness" and "Amen" are two words from the same root, set side by side
+- God's ancient plan is not only faithful; it is a faithfulness you can answer with an "Amen"
+- The word for the feast in verse 6 is מִשְׁתֶּה (mishteh)
+- Mishteh comes from the root for "drinking"
+- It is a banquet, not an ordinary meal
+- The "rich food full of marrow" (שְׁמָנִים מְמֻחָיִם) was the most prized dish at a feast of that time
+- "He has swallowed up death" in verse 8 is בִּלַּע הַמָּוֶת (billa hammavet)
+- The verb "swallow" is the same one used in 24:6 for the curse that "swallows" the earth
+- The curse that swallowed people is now itself swallowed by God
+- Paul quotes this line in 1 Corinthians 15:54: "Death is swallowed up in victory"
+- The covering over all peoples in verse 7 is פְּנֵי־הַלּוֹט (penei-hallot), a cloth over the face
+- It is like a mourning veil, or a film over everyone's eyes
+- Wiping away tears in verse 8 follows lifting the veil in verse 7: first people can see, then the tears can be dried

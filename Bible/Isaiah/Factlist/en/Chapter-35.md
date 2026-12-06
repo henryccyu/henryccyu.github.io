@@ -1,0 +1,76 @@
+# Isaiah Chapter 35 — Facts from the Hebrew Original (Bullet Edition)
+
+- The wilderness will be glad (v. 1)
+- The dry land will be glad (v. 1)
+- The desert will rejoice (v. 1)
+- The desert will blossom like a crocus (v. 1)
+- The desert will bloom with abundant flowers (v. 2)
+- The desert will rejoice greatly (v. 2)
+- The desert will shout and sing for joy (v. 2)
+- The glory of Lebanon will be given to the desert (v. 2)
+- The splendor of Carmel will be given to the desert (v. 2)
+- The splendor of Sharon will be given to the desert (v. 2)
+- They will see the glory of the LORD (v. 2)
+- They will see the splendor of our God (v. 2)
+- The prophet tells people to strengthen the weak hands (v. 3)
+- The prophet tells people to firm up the shaking knees (v. 3)
+- The prophet tells people to say to the anxious-hearted: Be strong (v. 4)
+- The prophet tells people to say to the anxious-hearted: Do not be afraid (v. 4)
+- God's vengeance is coming (v. 4)
+- God's repayment is coming (v. 4)
+- God himself will come and save you (v. 4)
+- Then the eyes of the blind will be opened (v. 5)
+- Then the ears of the deaf will be unstopped (v. 5)
+- Then the lame will leap like a deer (v. 6)
+- Then the tongue of the mute will sing for joy (v. 6)
+- Water will gush out in the wilderness (v. 6)
+- Streams will flow in the desert (v. 6)
+- The burning sand will become a pool (v. 7)
+- The thirsty ground will become springs of water (v. 7)
+- Where jackals used to lie down, grass will grow (v. 7)
+- Where jackals used to lie down, reeds will grow (v. 7)
+- Where jackals used to lie down, papyrus will grow (v. 7)
+- There will be a highway there (v. 8)
+- There will be a road there (v. 8)
+- The road will be called the Holy Way (v. 8)
+- The unclean will not travel on the Holy Way (v. 8)
+- The road is prepared for them alone (v. 8)
+- Even the foolish who walk on it will not lose their way (v. 8)
+- There will be no lion on the Holy Way (v. 9)
+- No fierce beast will go up on the Holy Way (v. 9)
+- No fierce beast will be found on the Holy Way (v. 9)
+- Only the redeemed will walk on the Holy Way (v. 9)
+- The ransomed of the LORD will return (v. 10)
+- They will come to Zion with shouting and singing (v. 10)
+- Everlasting joy will be on their heads (v. 10)
+- Joy will overtake them (v. 10)
+- Gladness will overtake them (v. 10)
+- Sorrow will flee away (v. 10)
+- Sighing will flee away (v. 10)
+**Implied facts:**
+- (The wilderness and dry land are not glad now, and the desert is not blossoming) (v. 1)
+- (There are people now whose hands are weak and whose knees shake) (v. 3)
+- (There are people now who are anxious and afraid) (v. 4)
+- (The blind cannot see now) (v. 5)
+- (The deaf cannot hear now) (v. 5)
+- (The lame cannot leap now) (v. 6)
+- (The mute cannot sing now) (v. 6)
+- (No water is gushing in the wilderness now) (v. 6)
+- (No streams flow in the desert now) (v. 6)
+- (The burning sand is dry now, with no water in it) (v. 7)
+- (There is no such Holy Way there yet) (v. 8)
+- (The ransomed are still in foreign lands; they have not yet returned to Zion) (v. 10)
+- (They still have sorrow and sighing) (v. 10)
+**Notes on the original text:**
+- The flower of verse 1 is חֲבַצָּלֶת (havatstselet), a bulb flower — a crocus or narcissus type
+- It pushes up in the Sharon plain after the autumn rain
+- A desert blooming overnight is the first picture of the great reversal in this chapter
+- The "burning sand" of verse 7 is שָׁרָב (sharab), ground shimmering with heat haze — the mirage
+- The "false water" your eyes see will become a real pool
+- The illusion turns into reality: a very clever reversal
+- The "Holy Way" of verse 8 uses מַסְלוּל (maslul), a raised, built-up highway
+- The text says the road is set there "for them" — so secure that even a person who is bad with directions cannot go wrong
+- The road itself guarantees that the traveler gets it right
+- In verse 10, joy "overtakes" (יַשִּׂיגוּן, yassigun) those who return, the way a pursuer catches up
+- Sorrow and sighing "flee" (נָסוּ, nasu)
+- One verb chases, the other runs: abstract feelings are written as two columns of people on the move

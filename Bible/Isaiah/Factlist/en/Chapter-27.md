@@ -1,0 +1,77 @@
+# Isaiah Chapter 27 — Facts from the Hebrew Original (Bullet Edition)
+
+- On that day, the LORD will punish Leviathan, the fleeing serpent, with his sword (v. 1)
+- The LORD will punish Leviathan, the twisting serpent (v. 1)
+- He will kill the great sea creature in the sea (v. 1)
+- His sword is hard (v. 1)
+- His sword is great (v. 1)
+- His sword is strong (v. 1)
+- On that day, there will be a pleasant vineyard (v. 2)
+- Sing about it (v. 2)
+- I, the LORD, am the keeper of the vineyard (v. 3)
+- I water it every moment (v. 3)
+- I guard it day and night (v. 3)
+- So that no one can harm it (v. 3)
+- I have no wrath (v. 4)
+- He asks who can set thorns and briers against him in battle (v. 4)
+- I would march through them (v. 4)
+- I would burn them all up together (v. 4)
+- Or else, let him take hold of my stronghold (v. 5)
+- Let him make peace with me (v. 5)
+- Yes, let him make peace with me (v. 5)
+- In days to come, Jacob will take root (v. 6)
+- Israel will bud (v. 6)
+- Israel will blossom (v. 6)
+- Their fruit will fill the whole face of the world (v. 6)
+- He did not strike them the way he struck those who struck them (v. 7)
+- They were not killed the way their killers were killed (v. 7)
+- When you sent her away, you contended with her in measure (v. 8)
+- On the day of the east wind, he drove her away with his fierce blast (v. 8)
+- By this, Jacob's sin will be paid for (v. 9)
+- This will be the full fruit of removing his sin (v. 9)
+- He will make the altar stones like chalk stones, crushed to pieces (v. 9)
+- The wooden poles will not stand (v. 9)
+- The incense altars will not stand (v. 9)
+- The fortified city will become solitary (v. 10)
+- The fortified city will become an abandoned dwelling place (v. 10)
+- The fortified city will become a forsaken dwelling place, like a wilderness (v. 10)
+- A calf will graze there (v. 10)
+- A calf will lie down there (v. 10)
+- A calf will eat up her branches (v. 10)
+- When the branches dry out, they are broken off (v. 11)
+- Women come and use them to make fires (v. 11)
+- This is a people with no understanding (v. 11)
+- The one who made them will not have compassion on them (v. 11)
+- The one who formed them will not be gracious to them (v. 11)
+- On that day, the LORD will thresh from the flowing stream of the great River to the Brook of Egypt (v. 12)
+- The children of Israel will be gathered up one by one (v. 12)
+- On that day, a great trumpet will be blown (v. 13)
+- Those who were perishing in the land of Assyria will come (v. 13)
+- Those who were driven out to the land of Egypt will come (v. 13)
+- They will worship the LORD on the holy mountain in Jerusalem (v. 13)
+**Implied facts:**
+- (Leviathan has not been punished yet) (v. 1)
+- (Someone wants to harm the vineyard, which is why it needs guarding day and night) (v. 3)
+- (Israel has not yet taken root and blossomed; the fruit has not yet filled the world) (v. 6)
+- (The altar stones are still standing now) (v. 9)
+- (The wooden poles and the incense altars are still standing now) (v. 9)
+- (The fortified city is still fortified; it has not yet become a lonely place) (v. 10)
+- (The children of Israel are still scattered across the lands between the River and the Brook of Egypt) (v. 12)
+- (Some Israelites are still in the land of Assyria, perishing) (v. 13)
+- (Some Israelites are still exiles driven out to the land of Egypt) (v. 13)
+**Notes on the original text:**
+- Leviathan (לִוְיָתָן) is given two fixed titles in verse 1: "the fleeing serpent" (נָחָשׁ בָּרִחַ) and "the twisting serpent" (נָחָשׁ עֲקַלָּתוֹן)
+- These titles come from ancient Canaanite stories about a battle with a chaos monster of the sea
+- The prophet borrows them to announce that even the oldest powers of chaos will be finished off on that day
+- The "pleasant vineyard" of verse 2 is כֶּרֶם חֶמֶד (kerem chemed)
+- Chapter 5 also has a vineyard song; there the owner was disappointed and gave the vineyard up
+- Here, twenty-two chapters later, the same owner keeps the vineyard himself and waters it every moment
+- The two songs face each other across the book
+- "Thorns and briers" in verse 4 is שָׁמִיר וָשָׁיִת (shamir vashayit)
+- After saying "I have no wrath," God almost seems to wish there were an enemy to fight
+- It is said in irony: there are no thorns in the vineyard to battle, because the anger has already stopped
+- What remains is the peace-making of verse 5
+- "One by one" in verse 12 is לְאַחַד אֶחָד (le'achad echad)
+- After the threshing comes a careful picking up, one at a time
+- The people gathered are not a heap of grain but persons, each with a name
+- The great trumpet of verse 13 widens that picture to the nations

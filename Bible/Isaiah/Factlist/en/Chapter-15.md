@@ -1,0 +1,52 @@
+# Isaiah Chapter 15 — Facts from the Hebrew Original (Bullet Edition)
+
+- This is the oracle about Moab (v. 1)
+- In a single night, Ar of Moab was laid waste and destroyed (v. 1)
+- In a single night, Kir of Moab was laid waste and destroyed (v. 1)
+- He has gone up to the temple and to Dibon (v. 2)
+- He has gone up to the high places to weep (v. 2)
+- Moab wails over Nebo (v. 2)
+- Moab wails over Medeba (v. 2)
+- Every head is shaved bald (v. 2)
+- Every beard is cut off (v. 2)
+- In the streets they wear sackcloth around their waists (v. 3)
+- On the rooftops they wail (v. 3)
+- In the public squares they wail (v. 3)
+- Everyone is melting down in tears (v. 3)
+- Heshbon is crying out (v. 4)
+- Elealeh is crying out (v. 4)
+- Their voices carry as far as Jahaz (v. 4)
+- Moab's soldiers are shouting (v. 4)
+- Moab's heart is trembling inside him (v. 4)
+- The prophet's heart cries out for Moab (v. 5)
+- Moab's refugees are fleeing to Zoar (v. 5)
+- Moab's refugees are fleeing to Eglath-shelishiyah (v. 5)
+- They climb the slope of Luhith, weeping as they go up (v. 5)
+- On the road to Horonaim they let out a cry of destruction (v. 5)
+- The waters of Nimrim have dried up (v. 6)
+- The grass has withered (v. 6)
+- The young grass is gone (v. 6)
+- There is nothing green left at all (v. 6)
+- The wealth they stored up will be carried away across the Brook of the Willows (v. 7)
+- Everything they had saved will be carried away across the Brook of the Willows (v. 7)
+- The cry of sorrow has gone all around Moab's borders (v. 8)
+- The wailing reaches as far as Eglaim (v. 8)
+- The wailing reaches as far as Beer-elim (v. 8)
+- The waters of Dimon are full of blood (v. 9)
+- The LORD will add even more on top of Dimon (v. 9)
+- A lion will catch up with the Moabites who escaped (v. 9)
+- A lion will catch up with the people who remain in the land (v. 9)
+
+**Implied facts:**
+- (The shaved heads, the cut beards, and the sackcloth mean the Moabites are mourning, as if at a funeral) (vv. 2–3)
+- (The refugees have lost their homes; all they can do is run south) (v. 5)
+- (The water sources around Nimrim have already been cut off) (v. 6)
+- (The wealth Moab saved up cannot be kept safe) (v. 7)
+- (Dimon's disaster is not over; there is more coming after it) (v. 9)
+- (Even the ones who escape will not get away — a lion is still waiting for them) (v. 9)
+
+**Notes on the original text:**
+- "In one night" (בְּלֵיל, be-lel) is repeated twice in verse 1, and the verb "has been laid waste" (שֻׁדַּד, shuddad) is in the perfect tense — "already destroyed"; the cities did not fall slowly — they were gone in a single night, and the translation keeps that hurried repetition.
+- In verse 3, "melting in tears" is literally יֹרֵד בַּבֶּכִי (yored babbekhi), "going down into weeping" — people sink into their tears as if drowning in them; the picture is heavier than "tears streaming down the face."
+- Verses 2–9 string together a long list of Moabite place names — Ar, Kir, Nebo, Medeba, Heshbon, Jahaz, Zoar, and more; the lament uses the names to trace the route of the disaster across the map, crying its way from north to south — the list of names is itself the map.
+- "Dimon" in verse 9 (דִּימוֹן, Dimon) differs from the word for "blood" (דָּם, dam) by only one letter; the prophet deliberately uses this near-sound-alike in place of the town's real name, Dibon (דִּיבֹן, Divon), to hint that this city's water is about to become blood-water — a classic Hebrew poetic pun.

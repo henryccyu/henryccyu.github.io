@@ -1,0 +1,52 @@
+# Isaiah Chapter 20 — Facts from the Hebrew Original (Bullet Edition)
+
+- The Tartan, sent by Sargon, king of Assyria, came to Ashdod (v. 1)
+- In that year the Tartan attacked Ashdod (v. 1)
+- The Tartan captured Ashdod (v. 1)
+- At that time, the LORD spoke through Isaiah (v. 2)
+- Isaiah is the son of Amoz (v. 2)
+- The LORD told Isaiah to take off the sackcloth from around his waist (v. 2)
+- The LORD told Isaiah to take off the sandals from his feet (v. 2)
+- Isaiah did what the LORD told him (v. 2)
+- Isaiah walked around naked (v. 2)
+- Isaiah walked around barefoot (v. 2)
+- The LORD calls Isaiah his servant (v. 3)
+- Isaiah walked naked for three years (v. 3)
+- Isaiah walked barefoot for three years (v. 3)
+- His walking this way was a sign about Egypt (v. 3)
+- His walking this way was a sign about Cush (v. 3)
+- His walking this way was a portent about Egypt (v. 3)
+- His walking this way was a portent about Cush (v. 3)
+- The king of Assyria will lead away Egypt's prisoners (v. 4)
+- The king of Assyria will lead away Cush's captives (v. 4)
+- Among the captives there will be old people (v. 4)
+- Among the captives there will be young people (v. 4)
+- All the captives will be naked (v. 4)
+- All the captives will be barefoot (v. 4)
+- All the captives will have their buttocks exposed (v. 4)
+- This will put Egypt to shame (v. 4)
+- People will be terrified because of Cush, the country they looked to for help (v. 5)
+- People will be ashamed because of Cush (v. 5)
+- People will be terrified because of Egypt, the country they bragged about (v. 5)
+- People will be ashamed because of Egypt (v. 5)
+- On that day, the people who live along this coast will speak (v. 6)
+- The coastal people will call Egypt and Cush the ones they had looked to for help (v. 6)
+- The coastal people had run away to Egypt and Cush asking to be rescued (v. 6)
+- They asked for rescue so they could escape from the king of Assyria (v. 6)
+- The coastal people will ask themselves how they can possibly escape (v. 6)
+
+**Implied facts:**
+- (Before he was told to take it off, Isaiah had sackcloth tied around his waist) (v. 2)
+- (Before he was told to take them off, Isaiah had sandals on his feet) (v. 2)
+- (In the future, Egypt will not even be able to protect itself) (v. 4)
+- (In the future, Cush will not be able to protect itself either) (v. 4)
+- (People had pinned their safety on Cush) (v. 5)
+- (People had pinned their safety on Egypt) (v. 5)
+- (The coastal people had thought that by fleeing to Egypt and Cush they would be saved) (v. 6)
+- (The road of depending on Egypt and Cush to escape Assyria leads nowhere) (v. 6)
+
+**Notes on the original text:**
+- "Tartan" in verse 1 (תַּרְתָּן, tartan) is not a personal name — it is the title of the Assyrian army's commander-in-chief; "Sargon" is Sargon II. This chapter is one of the rare pieces of straight history in the book that can be matched to a year in the Assyrian royal inscriptions — the battle for Ashdod, 711 BC.
+- "Naked" in verses 2–4 (עָרוֹם, arom) means stripped of the outer robe, left in only an undershirt — half-naked; that was exactly how prisoners were marched away. The prophet was not putting on a show: for three years he wore, ahead of time, the "uniform" the Egyptian captives would wear — his body itself was the prophecy.
+- "Sign and portent" in verse 3 (אוֹת וּמוֹפֵת, ot umofet) is a pair of words Deuteronomy often uses for the miracles God performed in Egypt; now Isaiah's body becomes the "sign" — and what the sign points to is Egypt's own fate. The choice of words is itself ironic.
+- "This coastland" in verse 6 (הָאִי הַזֶּה, hai hazeh): the word אִי ('i) usually means an island, but here it means the people living along the eastern Mediterranean coast, including Judah and the Philistine cities; their last line — "How can we escape?" — receives no answer, and the chapter ends on that unanswerable question.
