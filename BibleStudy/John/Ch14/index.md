@@ -6,11 +6,13 @@
 - [小组查经设计：如果你跟随耶稣，你最想问祂什么？](John14-Discussion-Design.mp3)（15 分 20 秒）— 以 14:5、8、22 设计的三个讨论单元与个人回应
 - [约翰福音第 13、14 章讲解朗读](John13-14-Explanation.mp3)（22 分 55 秒）
 - [约翰福音第 14 章讲解朗读](John14-Explanation.mp3)（34 分 36 秒）
+- [约翰福音第 14 章的对话结构](John14-Dialogue-Structure.mp3)（12 分 45 秒）— 耶稣主动启示与门徒疑问交织的叙事结构
 
 ## 文字版
 
 - [三个门徒的问题，也是后来信徒的典型疑问](https://henryccyu.github.io/BibleStudy/StudyPoints/John/FollowersTypicalQuestions.html)
 - [小组查经设计文字版](John14-Discussion-Design.md)
+- [约翰福音第 14 章的对话结构文字版](John14-Dialogue-Structure.md)
 
 ## 相关材料
 
