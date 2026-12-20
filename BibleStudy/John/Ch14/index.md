@@ -19,3 +19,9 @@
 - [约翰福音第 14 章 fact list](https://henryccyu.github.io/BibleStudy/factlists/John/Ch14.html)
 - [约翰福音第 14 章讲解](https://henryccyu.github.io/BibleStudy/factlists/John/Explanation/Ch14.html)
 - [约翰福音第 13、14 章讲解](https://henryccyu.github.io/BibleStudy/factlists/John/Explanation/Ch13-14.html)
+
+## 钟马田《Let Not Your Heart Be Troubled》研读朗读
+
+- [研读建议](John14-Lloyd-Jones-Reading-Guide.mp3)
+- [第一篇：你们心里不要忧愁](John14-Lloyd-Jones-Sermon1.mp3)
+- [第二篇：信神](John14-Lloyd-Jones-Sermon2.mp3)
