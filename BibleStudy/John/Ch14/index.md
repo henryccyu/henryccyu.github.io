@@ -25,3 +25,4 @@
 - [研读建议](John14-Lloyd-Jones-Reading-Guide.mp3)
 - [第一篇：你们心里不要忧愁](John14-Lloyd-Jones-Sermon1.mp3)
 - [第二篇：信神](John14-Lloyd-Jones-Sermon2.mp3)
+- [第三篇：也当信我](John14-Lloyd-Jones-Sermon3.mp3)（[文字版](John14-Lloyd-Jones-Sermon3.md)）
