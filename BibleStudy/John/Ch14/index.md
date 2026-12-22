@@ -29,3 +29,4 @@
 - [第四篇：在我父的家里](John14-Lloyd-Jones-Sermon4.mp3)（[文字版](John14-Lloyd-Jones-Sermon4.md)）
 - [第五篇：我去原是为你们预备地方](John14-Lloyd-Jones-Sermon5.mp3)（[文字版](John14-Lloyd-Jones-Sermon5.md)）
 - [第六篇：我必再来，接你们到我那里](John14-Lloyd-Jones-Sermon6.mp3)（[文字版](John14-Lloyd-Jones-Sermon6.md)）
+- [第七篇：我就是道路、真理、生命](John14-Lloyd-Jones-Sermon7.mp3)（[文字版](John14-Lloyd-Jones-Sermon7.md)）
