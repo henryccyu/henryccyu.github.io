@@ -26,3 +26,4 @@
 - [第一篇：你们心里不要忧愁](John14-Lloyd-Jones-Sermon1.mp3)（[文字版](John14-Lloyd-Jones-Sermon1.md)）
 - [第二篇：信神](John14-Lloyd-Jones-Sermon2.mp3)（[文字版](John14-Lloyd-Jones-Sermon2.md)）
 - [第三篇：也当信我](John14-Lloyd-Jones-Sermon3.mp3)（[文字版](John14-Lloyd-Jones-Sermon3.md)）
+- [第四篇：在我父的家里](John14-Lloyd-Jones-Sermon4.mp3)（[文字版](John14-Lloyd-Jones-Sermon4.md)）
