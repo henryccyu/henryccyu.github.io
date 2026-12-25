@@ -25,6 +25,35 @@
 - [Daniel](Daniel/) —— 但以理书：fact 拆解（12 章）与神学要点（12 章）
 - [Lamentations](Lamentations/) —— 耶利米哀歌：fact 拆解（5 章）与神学要点（5 章）
 
+- [Hosea](Hosea/) —— 何西阿书：fact 拆解（14 章）与神学要点（14 章）
+- [Joel](Joel/) —— 约珥书：fact 拆解（3 章）与神学要点（3 章）
+- [Amos](Amos/) —— 阿摩司书：fact 拆解（9 章）与神学要点（9 章）
+- [Obadiah](Obadiah/) —— 俄巴底亚书：fact 拆解（1 章）与神学要点（1 章）
+- [Jonah](Jonah/) —— 约拿书：fact 拆解（4 章）与神学要点（4 章）
+- [Micah](Micah/) —— 弥迦书：fact 拆解（7 章）与神学要点（7 章）
+- [Nahum](Nahum/) —— 那鸿书：fact 拆解（3 章）与神学要点（3 章）
+- [Habakkuk](Habakkuk/) —— 哈巴谷书：fact 拆解（3 章）与神学要点（3 章）
+- [Zephaniah](Zephaniah/) —— 西番雅书：fact 拆解（3 章）与神学要点（3 章）
+- [Haggai](Haggai/) —— 哈该书：fact 拆解（2 章）与神学要点（2 章）
+- [Zechariah](Zechariah/) —— 撒迦利亚书：fact 拆解（14 章）与神学要点（14 章）
+- [Malachi](Malachi/) —— 玛拉基书：fact 拆解（4 章）与神学要点（4 章）
+- [Hebrews](Hebrews/) —— 希伯来书：fact 拆解（13 章）与神学要点（13 章）
+- [James](James/) —— 雅各书：fact 拆解（5 章）与神学要点（5 章）
+- [1Peter](1Peter/) —— 彼得前书：fact 拆解（5 章）与神学要点（5 章）
+- [2Peter](2Peter/) —— 彼得后书：fact 拆解（3 章）与神学要点（3 章）
+- [1John](1John/) —— 约翰一书：fact 拆解（5 章）与神学要点（5 章）
+- [2John](2John/) —— 约翰二书：fact 拆解（1 章）与神学要点（1 章）
+- [3John](3John/) —— 约翰三书：fact 拆解（1 章）与神学要点（1 章）
+- [Jude](Jude/) —— 犹大书：fact 拆解（1 章）与神学要点（1 章）
+- [Revelation](Revelation/) —— 启示录：fact 拆解（22 章）与神学要点（22 章）
+- [Acts](Acts/) —— 使徒行传：fact 拆解（28 章）与神学要点（28 章）
+- [1Corinthians](1Corinthians/) —— 哥林多前书：fact 拆解（16 章）与神学要点（16 章）
+- [Galatians](Galatians/) —— 加拉太书：fact 拆解（6 章）与神学要点（6 章）
+- [Ephesians](Ephesians/) —— 以弗所书：fact 拆解（6 章）与神学要点（6 章）
+- [Philemon](Philemon/) —— 腓利门书：fact 拆解（1 章）与神学要点（1 章）
+- [SongOfSolomon](SongOfSolomon/) —— 雅歌：fact 拆解（8 章）与神学要点（8 章）
+- [Ecclesiastes](Ecclesiastes/) —— 传道书：fact 拆解（12 章）与神学要点（12 章）
+
 ## 其他文件
 
 - [1Corinthians13.md](1Corinthians13.md)
