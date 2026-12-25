@@ -17,3 +17,7 @@
 ## Fact 拆解
 
 - [FactLists（第1–21章）](FactLists/)
+
+## 神学要点（逐章）
+
+- [TheologicalPoints（第1–21章神学要点分析）](TheologicalPoints/)
