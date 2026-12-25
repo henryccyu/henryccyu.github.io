@@ -16,7 +16,7 @@
 
 ## Fact 拆解
 
-- [FactLists（第1–21章）](FactLists/)
+- [FactLists（第1–21章）](factlists/)
 
 ## 神学要点（逐章）
 

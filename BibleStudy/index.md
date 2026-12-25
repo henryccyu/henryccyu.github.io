@@ -8,10 +8,11 @@
 
 - [John](John/) —— 约翰福音：讲解（Ch01–Ch04）、FactLists、14 章钟马田专题、17 章《The Assurance of Our Salvation》专题
 - [Luke](Luke/) —— 路加福音：fact 拆解（24 章）与神学要点（24 章）
+- [Mark](Mark/) —— 马可福音：fact 拆解（16 章）与神学要点（16 章）
 - [Matthew](Matthew/) —— 马太福音：fact list（28 章，逐章在 factlist/ 里）
 - [Isaiah](Isaiah/) —— 以赛亚书：fact list（66 章，在 factlists/ 里）
 - [Proverbs](Proverbs/) —— 箴言：第十章讲解
-- [factlists](factlists/) —— 罗马书 fact list（16 章）
+- [Romans](Romans/) —— 罗马书：fact 拆解（16 章）
 - [Fall-2019](Fall-2019/)
 - [Fall2025](Fall2025/)
 - [LifeOfDavid1-Spring2019](LifeOfDavid1-Spring2019/)
