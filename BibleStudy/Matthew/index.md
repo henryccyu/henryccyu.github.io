@@ -32,3 +32,7 @@
 - [第26章](factlists/Ch26.md)
 - [第27章](factlists/Ch27.md)
 - [第28章](factlists/Ch28.md)
+
+## 神学要点
+
+- [TheologicalPoints（第1–28章神学要点分析）](TheologicalPoints/)
