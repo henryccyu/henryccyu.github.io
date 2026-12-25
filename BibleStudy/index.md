@@ -81,6 +81,8 @@
 - [Psalms](Psalms/) —— 诗篇：fact 拆解（150 篇）与神学要点（150 篇）
 - [Job](Job/) —— 约伯记：fact 拆解（42 章）与神学要点（42 章）
 
+- [Genesis](Genesis/) —— 创世记：fact 拆解（50 章）与神学要点（50 章）
+
 ## 其他文件
 
 - [1Corinthians13.md](1Corinthians13.md)

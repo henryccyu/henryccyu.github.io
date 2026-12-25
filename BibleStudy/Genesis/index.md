@@ -1,0 +1,4 @@
+# 创世记
+
+- [Fact 拆解（第1–50章）](factlists/)
+- [神学要点（第1–50章）](TheologicalPoints/)
