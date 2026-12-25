@@ -20,6 +20,11 @@
 - [StudyPoints](StudyPoints/)
 - [Zhuolin](Zhuolin/)
 
+- [Jeremiah](Jeremiah/) —— 耶利米书：fact 拆解（52 章）与神学要点（52 章）
+- [Ezekiel](Ezekiel/) —— 以西结书：fact 拆解（48 章）与神学要点（48 章）
+- [Daniel](Daniel/) —— 但以理书：fact 拆解（12 章）与神学要点（12 章）
+- [Lamentations](Lamentations/) —— 耶利米哀歌：fact 拆解（5 章）与神学要点（5 章）
+
 ## 其他文件
 
 - [1Corinthians13.md](1Corinthians13.md)
