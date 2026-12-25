@@ -54,6 +54,33 @@
 - [SongOfSolomon](SongOfSolomon/) —— 雅歌：fact 拆解（8 章）与神学要点（8 章）
 - [Ecclesiastes](Ecclesiastes/) —— 传道书：fact 拆解（12 章）与神学要点（12 章）
 
+- [Exodus](Exodus/) —— 出埃及记：fact 拆解（40 章）与神学要点（40 章）
+- [Leviticus](Leviticus/) —— 利未记：fact 拆解（27 章）与神学要点（27 章）
+- [Numbers](Numbers/) —— 民数记：fact 拆解（36 章）与神学要点（36 章）
+- [Deuteronomy](Deuteronomy/) —— 申命记：fact 拆解（34 章）与神学要点（34 章）
+- [Joshua](Joshua/) —— 约书亚记：fact 拆解（24 章）与神学要点（24 章）
+- [Judges](Judges/) —— 士师记：fact 拆解（21 章）与神学要点（21 章）
+- [Ruth](Ruth/) —— 路得记：fact 拆解（4 章）与神学要点（4 章）
+- [1Samuel](1Samuel/) —— 撒母耳记上：fact 拆解（31 章）与神学要点（31 章）
+- [2Samuel](2Samuel/) —— 撒母耳记下：fact 拆解（24 章）与神学要点（24 章）
+- [1Kings](1Kings/) —— 列王纪上：fact 拆解（22 章）与神学要点（22 章）
+- [2Kings](2Kings/) —— 列王纪下：fact 拆解（25 章）与神学要点（25 章）
+- [1Chronicles](1Chronicles/) —— 历代志上：fact 拆解（29 章）与神学要点（29 章）
+- [2Chronicles](2Chronicles/) —— 历代志下：fact 拆解（36 章）与神学要点（36 章）
+- [Ezra](Ezra/) —— 以斯拉记：fact 拆解（10 章）与神学要点（10 章）
+- [Nehemiah](Nehemiah/) —— 尼希米记：fact 拆解（13 章）与神学要点（13 章）
+- [Esther](Esther/) —— 以斯帖记：fact 拆解（10 章）与神学要点（10 章）
+- [2Corinthians](2Corinthians/) —— 哥林多后书：fact 拆解（13 章）与神学要点（13 章）
+- [Philippians](Philippians/) —— 腓立比书：fact 拆解（4 章）与神学要点（4 章）
+- [Colossians](Colossians/) —— 歌罗西书：fact 拆解（4 章）与神学要点（4 章）
+- [1Timothy](1Timothy/) —— 提摩太前书：fact 拆解（6 章）与神学要点（6 章）
+- [2Timothy](2Timothy/) —— 提摩太后书：fact 拆解（4 章）与神学要点（4 章）
+- [Titus](Titus/) —— 提多书：fact 拆解（3 章）与神学要点（3 章）
+- [1Thessalonians](1Thessalonians/) —— 帖撒罗尼迦前书：fact 拆解（5 章）与神学要点（5 章）
+- [2Thessalonians](2Thessalonians/) —— 帖撒罗尼迦后书：fact 拆解（3 章）与神学要点（3 章）
+- [Psalms](Psalms/) —— 诗篇：fact 拆解（150 篇）与神学要点（150 篇）
+- [Job](Job/) —— 约伯记：fact 拆解（42 章）与神学要点（42 章）
+
 ## 其他文件
 
 - [1Corinthians13.md](1Corinthians13.md)
