@@ -8,6 +8,7 @@
 - [第四章：耶稣是生命的活水，也是世界的救主](Ch04.md)（[MP3 朗读](John04-Explanation.mp3)）
 - [第13、14章讲解](Ch13-14.md)
 - [第14章讲解](Ch14.md)
+- [ChatGPT按七步驟解析第14章](John14-ChatGPT-7steps.html)
 
 ## 专题与朗读
 
